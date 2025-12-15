@@ -1,0 +1,35 @@
+# AmbedkarGPT 
+
+## Goal
+
+AmbedkarGPT answers questions about **Dr. B. R. Ambedkar** using his original writings instead of general internet knowledge.
+
+---
+
+## Approach
+
+I used a **Retrieval-Augmented Generation (RAG)** approach.
+
+1. Documents are stored and split into small chunks
+2. Each chunk is converted into embeddings
+3. User query is matched with similar chunks
+4. Retrieved content is sent to the LLM
+5. LLM generates an answer based only on that content
+
+---
+
+## Models
+
+* **Embedding model** for semantic search
+* **Small local LLM (Ollama)** to handle limited system memory
+
+---
+
+## Benefits
+
+* Reduces hallucination
+* Answers are source-based
+* Easy to scale with more documents
+
+---
+

@@ -1,0 +1,57 @@
+# ------------------------------
+# Core ML & Embeddings
+# ------------------------------
+sentence-transformers==2.7.0
+torch>=2.0.0
+
+# ------------------------------
+# NLP & Parsing
+# ------------------------------
+spacy==3.7.4
+pdfplumber==0.11.0
+pypdf
+
+# ------------------------------
+# Knowledge Graph
+# ------------------------------
+networkx==3.2.1
+python-igraph==0.11.4
+leidenalg==0.10.2
+
+# ------------------------------
+# Vector Search
+# ------------------------------
+faiss-cpu==1.8.0
+
+# ------------------------------
+# LLM
+# ------------------------------
+#langchain==0.2.14
+#langchain-community==0.2.12
+
+langchain==0.2.6 
+langchain-core==0.2.10 
+langchain-community==0.2.6
+
+# ------------------------------
+# Data & Utilities
+# ------------------------------
+numpy==1.26.4
+pandas==2.2.2
+pyyaml==6.0.1
+tqdm==4.66.4
+
+# ------------------------------
+# Testing
+# ------------------------------
+pytest==8.2.2
+
+# ------------------------------
+# Packaging
+# ------------------------------
+setuptools>=69.0.0
+wheel
+
+# spaCy model 
+
+#https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl

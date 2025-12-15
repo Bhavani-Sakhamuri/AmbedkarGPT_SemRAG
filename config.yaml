@@ -1,0 +1,30 @@
+paths:
+  pdf: "data/Ambedkar_works.pdf"
+  chunks_json: "data/processed/chunks.json"
+  kg_pkl: "data/processed/knowledge_graph.pkl"
+  community_summaries: "data/processed/community_summaries.json"
+
+chunking:
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+  sentence_split_model: "en_core_web_sm"
+  cosine_merge_threshold: 0.8
+  max_tokens_per_chunk: 1024
+  sub_chunk_tokens: 128
+  sub_chunk_overlap: 32
+  store_embeddings_in_chunks_json: true
+
+llm:
+  provider: "ollama"
+  model: "llama3.2:1b"
+  temperature: 0.2
+  max_tokens: 300
+
+summarization:
+  top_n: 50
+  batch_size: 1
+  sentences: 3
+
+retrieval:
+  alpha: 0.7
+  beta: 0.3
+
